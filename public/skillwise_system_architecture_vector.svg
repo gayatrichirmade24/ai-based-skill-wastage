@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <style>
+      .page { fill: #ffffff; }
+      .box { fill: #ffffff; stroke: #111827; stroke-width: 2.2; }
+      .outer { fill: none; stroke: #111827; stroke-width: 2.5; }
+      .soft { fill: #f8fafc; stroke: #111827; stroke-width: 2.1; }
+      .title { font: 800 24px Arial, sans-serif; fill: #000; }
+      .label { font: 700 18px Arial, sans-serif; fill: #000; }
+      .small { font: 600 15px Arial, sans-serif; fill: #000; }
+      .tiny { font: 600 13px Arial, sans-serif; fill: #000; }
+      .arrow { stroke: #111827; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
+      .arrowBoth { stroke: #111827; stroke-width: 2.2; fill: none; marker-start: url(#arrowStart); marker-end: url(#arrow); }
+      .db { fill: #ffffff; stroke: #111827; stroke-width: 2; }
+      .userIcon { stroke: #000; stroke-width: 4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#111827"/>
+    </marker>
+    <marker id="arrowStart" markerWidth="10" markerHeight="10" refX="2" refY="5" orient="auto">
+      <path d="M9,1 L1,5 L9,9 Z" fill="#111827"/>
+    </marker>
+  </defs>
+
+  <rect class="page" width="1600" height="1000"/>
+  <rect class="outer" x="16" y="16" width="1568" height="968"/>
+
+  <!-- User -->
+  <g transform="translate(94,34)">
+    <circle class="userIcon" cx="28" cy="22" r="14"/>
+    <path class="userIcon" d="M0 72c4-36 52-36 56 0z"/>
+    <text class="label" x="28" y="110" text-anchor="middle">User</text>
+    <text class="small" x="28" y="135" text-anchor="middle">(Candidate)</text>
+  </g>
+
+  <!-- Frontend -->
+  <rect class="box" x="300" y="52" width="990" height="82" rx="8"/>
+  <text class="title" x="795" y="88" text-anchor="middle">Web Application (Frontend)</text>
+  <text class="label" x="795" y="116" text-anchor="middle">(React.js / Tailwind CSS)</text>
+
+  <!-- Backend container -->
+  <rect class="box" x="320" y="188" width="1020" height="470" rx="8"/>
+  <text class="title" x="830" y="220" text-anchor="middle">Backend Application (FastAPI)</text>
+
+  <!-- Backend modules -->
+  <g>
+    <rect class="soft" x="342" y="242" width="154" height="94" rx="7"/>
+    <text class="small" x="419" y="278" text-anchor="middle">User</text>
+    <text class="small" x="419" y="301" text-anchor="middle">Management</text>
+    <text class="small" x="419" y="324" text-anchor="middle">(Profile)</text>
+
+    <rect class="soft" x="512" y="242" width="154" height="94" rx="7"/>
+    <text class="small" x="589" y="278" text-anchor="middle">Resume</text>
+    <text class="small" x="589" y="301" text-anchor="middle">Upload</text>
+    <text class="small" x="589" y="324" text-anchor="middle">Module</text>
+
+    <rect class="soft" x="682" y="242" width="170" height="94" rx="7"/>
+    <text class="small" x="767" y="278" text-anchor="middle">Current Role</text>
+    <text class="small" x="767" y="301" text-anchor="middle">Input</text>
+    <text class="small" x="767" y="324" text-anchor="middle">Module</text>
+
+    <rect class="soft" x="868" y="242" width="154" height="94" rx="7"/>
+    <text class="small" x="945" y="286" text-anchor="middle">Dashboard</text>
+    <text class="small" x="945" y="309" text-anchor="middle">Module</text>
+
+    <rect class="soft" x="1038" y="242" width="154" height="94" rx="7"/>
+    <text class="small" x="1115" y="286" text-anchor="middle">History</text>
+    <text class="small" x="1115" y="309" text-anchor="middle">Module</text>
+
+    <rect class="soft" x="1208" y="242" width="112" height="94" rx="7"/>
+    <text class="small" x="1264" y="278" text-anchor="middle">Report</text>
+    <text class="small" x="1264" y="301" text-anchor="middle">Generation</text>
+    <text class="small" x="1264" y="324" text-anchor="middle">Module</text>
+  </g>
+
+  <!-- AI engine -->
+  <rect class="box" x="340" y="360" width="980" height="270" rx="8"/>
+  <text class="title" x="830" y="391" text-anchor="middle">AI &amp; Processing Engine</text>
+
+  <!-- AI row 1 -->
+  <rect class="soft" x="362" y="424" width="150" height="84" rx="7"/>
+  <text class="small" x="437" y="452" text-anchor="middle">Resume Parser</text>
+  <text class="small" x="437" y="475" text-anchor="middle">(PDF Text</text>
+  <text class="small" x="437" y="498" text-anchor="middle">Extraction)</text>
+
+  <rect class="soft" x="548" y="424" width="168" height="84" rx="7"/>
+  <text class="small" x="632" y="452" text-anchor="middle">Resume Skill</text>
+  <text class="small" x="632" y="475" text-anchor="middle">Extraction</text>
+  <text class="small" x="632" y="498" text-anchor="middle">(NLP)</text>
+
+  <rect class="soft" x="752" y="424" width="184" height="84" rx="7"/>
+  <text class="small" x="844" y="452" text-anchor="middle">Current Role</text>
+  <text class="small" x="844" y="475" text-anchor="middle">Skill Parser</text>
+  <text class="small" x="844" y="498" text-anchor="middle">(NLP)</text>
+
+  <rect class="soft" x="972" y="424" width="184" height="84" rx="7"/>
+  <text class="small" x="1064" y="464" text-anchor="middle">Skill Matching</text>
+  <text class="small" x="1064" y="487" text-anchor="middle">Engine</text>
+
+  <rect class="soft" x="1192" y="424" width="110" height="84" rx="7"/>
+  <text class="small" x="1247" y="452" text-anchor="middle">Skill</text>
+  <text class="small" x="1247" y="475" text-anchor="middle">Wastage</text>
+  <text class="small" x="1247" y="498" text-anchor="middle">Score</text>
+
+  <path class="arrow" d="M512 466h30"/>
+  <path class="arrow" d="M716 466h30"/>
+  <path class="arrow" d="M936 466h30"/>
+  <path class="arrow" d="M1156 466h30"/>
+
+  <!-- AI row 2 -->
+  <rect class="soft" x="362" y="542" width="116" height="72" rx="7"/>
+  <text class="small" x="420" y="567" text-anchor="middle">AI Mock</text>
+  <text class="small" x="420" y="590" text-anchor="middle">Interview</text>
+
+  <rect class="soft" x="512" y="542" width="116" height="72" rx="7"/>
+  <text class="small" x="570" y="567" text-anchor="middle">AI Chatbot</text>
+  <text class="small" x="570" y="590" text-anchor="middle">(Gemini)</text>
+
+  <rect class="soft" x="662" y="542" width="150" height="72" rx="7"/>
+  <text class="small" x="737" y="567" text-anchor="middle">Career Roadmap</text>
+  <text class="small" x="737" y="590" text-anchor="middle">Generator</text>
+
+  <rect class="soft" x="846" y="542" width="150" height="72" rx="7"/>
+  <text class="small" x="921" y="567" text-anchor="middle">Resume</text>
+  <text class="small" x="921" y="590" text-anchor="middle">Suggestion</text>
+
+  <rect class="soft" x="1030" y="542" width="150" height="72" rx="7"/>
+  <text class="small" x="1105" y="567" text-anchor="middle">Role</text>
+  <text class="small" x="1105" y="590" text-anchor="middle">Recommendation</text>
+
+  <rect class="soft" x="1214" y="542" width="88" height="72" rx="7"/>
+  <text class="small" x="1258" y="567" text-anchor="middle">Job Fit</text>
+  <text class="small" x="1258" y="590" text-anchor="middle">Score</text>
+
+  <path class="arrow" d="M1247 508v28"/>
+  <path class="arrow" d="M1214 578h-28"/>
+  <path class="arrow" d="M1030 578h-28"/>
+  <path class="arrow" d="M846 578h-28"/>
+  <path class="arrow" d="M662 578h-28"/>
+  <path class="arrow" d="M512 578h-28"/>
+
+  <!-- AI services -->
+  <rect class="box" x="320" y="682" width="1020" height="72" rx="6"/>
+  <text class="title" x="830" y="711" text-anchor="middle">AI Services</text>
+  <text class="label" x="830" y="738" text-anchor="middle">(Gemini API, NLP Models)</text>
+  <path class="arrowBoth" d="M830 630v46"/>
+
+  <!-- Auth -->
+  <rect class="box" x="1362" y="216" width="130" height="432" rx="7"/>
+  <text class="label" x="1427" y="408" text-anchor="middle">Authentication</text>
+  <text class="label" x="1427" y="434" text-anchor="middle">Service</text>
+  <text class="label" x="1427" y="468" text-anchor="middle">(Firebase</text>
+  <text class="label" x="1427" y="494" text-anchor="middle">Auth)</text>
+  <path class="arrow" d="M1290 93h112v116"/>
+  <path class="arrowBoth" d="M1340 432h20"/>
+  <path class="arrowBoth" d="M1427 648v150"/>
+
+  <!-- Frontend backend link -->
+  <path class="arrowBoth" d="M795 134v52"/>
+
+  <!-- User actions -->
+  <g transform="translate(20,150)">
+    <rect class="box" x="0" y="0" width="210" height="40" rx="6"/>
+    <text class="small" x="105" y="26" text-anchor="middle">Sign up / Log in</text>
+    <rect class="box" x="0" y="58" width="210" height="40" rx="6"/>
+    <text class="small" x="105" y="84" text-anchor="middle">Complete Profile</text>
+    <rect class="box" x="0" y="116" width="210" height="40" rx="6"/>
+    <text class="small" x="105" y="142" text-anchor="middle">Upload Resume (PDF)</text>
+    <rect class="box" x="0" y="174" width="210" height="40" rx="6"/>
+    <text class="small" x="105" y="200" text-anchor="middle">Current Role Details</text>
+    <rect class="box" x="0" y="232" width="210" height="40" rx="6"/>
+    <text class="small" x="105" y="258" text-anchor="middle">Click Analyze</text>
+
+    <rect class="box" x="0" y="290" width="210" height="176" rx="6"/>
+    <text class="small" x="105" y="318" text-anchor="middle">View Results</text>
+    <text class="tiny" x="20" y="350">• Skill Wastage Score</text>
+    <text class="tiny" x="20" y="375">• Job Fit Score</text>
+    <text class="tiny" x="20" y="400">• Matched / Missing Skills</text>
+    <text class="tiny" x="20" y="425">• Role Recommendations</text>
+    <text class="tiny" x="20" y="450">• Resume Suggestions</text>
+
+    <rect class="box" x="0" y="490" width="210" height="40" rx="6"/>
+    <text class="small" x="105" y="516" text-anchor="middle">Mock Interview</text>
+    <rect class="box" x="0" y="548" width="210" height="40" rx="6"/>
+    <text class="small" x="105" y="574" text-anchor="middle">AI Chatbot</text>
+    <rect class="box" x="0" y="606" width="210" height="54" rx="6"/>
+    <text class="small" x="105" y="628" text-anchor="middle">AI Career Roadmap</text>
+    <text class="small" x="105" y="650" text-anchor="middle">Generator</text>
+    <rect class="box" x="0" y="684" width="210" height="40" rx="6"/>
+    <text class="small" x="105" y="710" text-anchor="middle">Open History</text>
+    <rect class="box" x="0" y="742" width="210" height="40" rx="6"/>
+    <text class="small" x="105" y="768" text-anchor="middle">Download Report (PDF)</text>
+  </g>
+
+  <path class="arrow" d="M230 170h70"/>
+  <path class="arrow" d="M230 228h70"/>
+  <path class="arrow" d="M230 286h70"/>
+  <path class="arrow" d="M230 344h70"/>
+  <path class="arrow" d="M230 402h70"/>
+  <path class="arrow" d="M230 532h70"/>
+  <path class="arrow" d="M230 660h70"/>
+  <path class="arrow" d="M230 718h70"/>
+  <path class="arrow" d="M230 776h70"/>
+  <path class="arrow" d="M230 854h70"/>
+  <path class="arrow" d="M230 912h70"/>
+
+  <!-- Database -->
+  <rect class="box" x="320" y="810" width="1150" height="142" rx="8"/>
+  <text class="title" x="895" y="842" text-anchor="middle">Database</text>
+
+  <g transform="translate(360,855)">
+    <g>
+      <ellipse class="db" cx="45" cy="14" rx="45" ry="14"/>
+      <path class="db" d="M0 14v64c0 8 20 14 45 14s45-6 45-14V14"/>
+      <ellipse class="db" cx="45" cy="78" rx="45" ry="14"/>
+      <text class="tiny" x="45" y="48" text-anchor="middle">Users</text>
+      <text class="tiny" x="45" y="68" text-anchor="middle">Collection</text>
+    </g>
+    <g transform="translate(135,0)">
+      <ellipse class="db" cx="45" cy="14" rx="45" ry="14"/>
+      <path class="db" d="M0 14v64c0 8 20 14 45 14s45-6 45-14V14"/>
+      <ellipse class="db" cx="45" cy="78" rx="45" ry="14"/>
+      <text class="tiny" x="45" y="48" text-anchor="middle">Resumes</text>
+      <text class="tiny" x="45" y="68" text-anchor="middle">Collection</text>
+    </g>
+    <g transform="translate(270,0)">
+      <ellipse class="db" cx="45" cy="14" rx="45" ry="14"/>
+      <path class="db" d="M0 14v64c0 8 20 14 45 14s45-6 45-14V14"/>
+      <ellipse class="db" cx="45" cy="78" rx="45" ry="14"/>
+      <text class="tiny" x="45" y="48" text-anchor="middle">Skill Analysis</text>
+      <text class="tiny" x="45" y="68" text-anchor="middle">Collection</text>
+    </g>
+    <g transform="translate(405,0)">
+      <ellipse class="db" cx="45" cy="14" rx="45" ry="14"/>
+      <path class="db" d="M0 14v64c0 8 20 14 45 14s45-6 45-14V14"/>
+      <ellipse class="db" cx="45" cy="78" rx="45" ry="14"/>
+      <text class="tiny" x="45" y="48" text-anchor="middle">Roadmaps</text>
+      <text class="tiny" x="45" y="68" text-anchor="middle">Collection</text>
+    </g>
+    <g transform="translate(540,0)">
+      <ellipse class="db" cx="45" cy="14" rx="45" ry="14"/>
+      <path class="db" d="M0 14v64c0 8 20 14 45 14s45-6 45-14V14"/>
+      <ellipse class="db" cx="45" cy="78" rx="45" ry="14"/>
+      <text class="tiny" x="45" y="48" text-anchor="middle">Interviews</text>
+      <text class="tiny" x="45" y="68" text-anchor="middle">Collection</text>
+    </g>
+    <g transform="translate(675,0)">
+      <ellipse class="db" cx="45" cy="14" rx="45" ry="14"/>
+      <path class="db" d="M0 14v64c0 8 20 14 45 14s45-6 45-14V14"/>
+      <ellipse class="db" cx="45" cy="78" rx="45" ry="14"/>
+      <text class="tiny" x="45" y="48" text-anchor="middle">Chat History</text>
+      <text class="tiny" x="45" y="68" text-anchor="middle">Collection</text>
+    </g>
+    <g transform="translate(810,0)">
+      <ellipse class="db" cx="45" cy="14" rx="45" ry="14"/>
+      <path class="db" d="M0 14v64c0 8 20 14 45 14s45-6 45-14V14"/>
+      <ellipse class="db" cx="45" cy="78" rx="45" ry="14"/>
+      <text class="tiny" x="45" y="48" text-anchor="middle">Reports</text>
+      <text class="tiny" x="45" y="68" text-anchor="middle">Collection</text>
+    </g>
+    <g transform="translate(945,0)">
+      <ellipse class="db" cx="45" cy="14" rx="45" ry="14"/>
+      <path class="db" d="M0 14v64c0 8 20 14 45 14s45-6 45-14V14"/>
+      <ellipse class="db" cx="45" cy="78" rx="45" ry="14"/>
+      <text class="tiny" x="45" y="48" text-anchor="middle">Job Market</text>
+      <text class="tiny" x="45" y="68" text-anchor="middle">Dataset</text>
+    </g>
+  </g>
+
+  <path class="arrowBoth" d="M830 754v50"/>
+</svg>

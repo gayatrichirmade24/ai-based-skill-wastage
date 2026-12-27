@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <style>
+      .bg { fill: #f8fbff; }
+      .titleBox { fill: #0b2b5c; stroke: #071f45; stroke-width: 2; }
+      .title { font: 700 38px Arial, sans-serif; fill: #ffffff; letter-spacing: 1px; }
+      .card { fill: #ffffff; stroke-width: 2.2; }
+      .cardTitle { font: 800 23px Arial, sans-serif; fill: #07142f; text-anchor: middle; }
+      .body { font: 700 17px Arial, sans-serif; fill: #111827; }
+      .cardText { text-anchor: middle; }
+      .small { font: 700 16px Arial, sans-serif; fill: #1f2937; }
+      .num { font: 800 21px Arial, sans-serif; fill: #ffffff; }
+      .arrow { stroke: #0f2f5f; stroke-width: 3; fill: none; marker-end: url(#arrowHead); }
+      .softArrow { stroke: #64748b; stroke-width: 2.5; fill: none; marker-end: url(#arrowHeadSoft); }
+      .icon { stroke: #0f2f5f; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+      .iconFill { fill: #0f2f5f; }
+      .badge { fill: #0f2f5f; }
+      .storage { fill: #eef6ff; stroke: #7aa7df; stroke-width: 2; }
+      .outcome { fill: #ffffff; stroke: #7aa7df; stroke-width: 2; stroke-dasharray: 8 6; }
+    </style>
+    <marker id="arrowHead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#0f2f5f"/>
+    </marker>
+    <marker id="arrowHeadSoft" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1000"/>
+  <rect x="32" y="32" width="1536" height="936" rx="18" fill="#ffffff" stroke="#0f2f5f" stroke-width="2"/>
+
+  <rect class="titleBox" x="470" y="18" width="660" height="64" rx="12"/>
+  <text class="title" x="800" y="61" text-anchor="middle">PROPOSED METHODOLOGY</text>
+
+  <!-- Card 1 -->
+  <g transform="translate(75,120)">
+    <rect class="card" x="0" y="0" width="295" height="210" rx="16" stroke="#2b65ad"/>
+    <rect x="0" y="0" width="295" height="48" rx="16" fill="#e7f0ff"/>
+    <circle class="badge" cx="17" cy="17" r="22"/>
+    <text class="num" x="17" y="24" text-anchor="middle">1</text>
+    <text class="cardTitle" x="148" y="31" text-anchor="middle">Collect User Data</text>
+    <circle class="iconFill" cx="70" cy="85" r="22"/>
+    <path class="iconFill" d="M35 145c8-36 62-36 70 0z"/>
+    <rect class="icon" x="158" y="70" width="62" height="78" rx="6"/>
+    <path class="icon" d="M200 70v25h20"/>
+    <text class="body cardText" x="148" y="174">Collect profile, role,</text>
+    <text class="body cardText" x="148" y="198">skills and resume</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(440,120)">
+    <rect class="card" x="0" y="0" width="295" height="210" rx="16" stroke="#2b65ad"/>
+    <rect x="0" y="0" width="295" height="48" rx="16" fill="#e7f0ff"/>
+    <circle class="badge" cx="17" cy="17" r="22"/>
+    <text class="num" x="17" y="24" text-anchor="middle">2</text>
+    <text class="cardTitle" x="148" y="24" text-anchor="middle">Resume Processing</text>
+    <text class="cardTitle" x="148" y="47" text-anchor="middle">&amp; Skill Extraction</text>
+    <rect class="icon" x="52" y="78" width="58" height="72" rx="6"/>
+    <path class="icon" d="M94 78v22h16"/>
+    <path class="icon" d="M130 112h48"/>
+    <path class="icon" d="M162 98l18 14-18 14"/>
+    <path class="icon" d="M210 88c-20 4-28 32-6 43-16 10-5 34 14 28"/>
+    <path class="icon" d="M218 78v86"/>
+    <text class="body cardText" x="148" y="174">Parse resume text</text>
+    <text class="body cardText" x="148" y="198">and extract skills</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(805,120)">
+    <rect class="card" x="0" y="0" width="295" height="210" rx="16" stroke="#3f8f4d"/>
+    <rect x="0" y="0" width="295" height="48" rx="16" fill="#e8f7eb"/>
+    <circle cx="17" cy="17" r="22" fill="#2f7d38"/>
+    <text class="num" x="17" y="24" text-anchor="middle">3</text>
+    <text class="cardTitle" x="148" y="24" text-anchor="middle">Skill Analysis</text>
+    <text class="cardTitle" x="148" y="47" text-anchor="middle">&amp; Classification</text>
+    <circle cx="86" cy="100" r="32" fill="#60a5fa" opacity="0.8"/>
+    <circle cx="125" cy="100" r="32" fill="#86efac" opacity="0.8"/>
+    <circle cx="106" cy="132" r="32" fill="#fdba74" opacity="0.8"/>
+    <rect class="icon" x="190" y="78" width="56" height="76" rx="6"/>
+    <path class="icon" d="M202 100l8 8 16-18"/>
+    <path class="icon" d="M202 126l8 8 16-18"/>
+    <text class="body cardText" x="148" y="174">Classify active, missing,</text>
+    <text class="body cardText" x="148" y="198">unused and wasted skills</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(1170,120)">
+    <rect class="card" x="0" y="0" width="295" height="210" rx="16" stroke="#b78316"/>
+    <rect x="0" y="0" width="295" height="48" rx="16" fill="#fff4d6"/>
+    <circle cx="17" cy="17" r="22" fill="#9a6208"/>
+    <text class="num" x="17" y="24" text-anchor="middle">4</text>
+    <text class="cardTitle" x="148" y="24" text-anchor="middle">Compare Role</text>
+    <text class="cardTitle" x="148" y="47" text-anchor="middle">&amp; Market Demand</text>
+    <rect class="icon" x="58" y="92" width="82" height="54" rx="7"/>
+    <path class="icon" d="M77 92v-15h44v15"/>
+    <circle class="icon" cx="205" cy="105" r="34"/>
+    <path class="icon" d="M230 130l28 28"/>
+    <path class="icon" d="M188 119v-25M205 119V82M222 119v-42"/>
+    <text class="body cardText" x="148" y="174">Compare current role</text>
+    <text class="body cardText" x="148" y="198">with market demand</text>
+  </g>
+
+  <!-- Arrows top -->
+  <path class="arrow" d="M370 225 H425"/>
+  <path class="arrow" d="M735 225 H790"/>
+  <path class="arrow" d="M1100 225 H1155"/>
+
+  <!-- Card 5 -->
+  <g transform="translate(75,410)">
+    <rect class="card" x="0" y="0" width="295" height="210" rx="16" stroke="#7253ad"/>
+    <rect x="0" y="0" width="295" height="48" rx="16" fill="#efe8ff"/>
+    <circle cx="17" cy="17" r="22" fill="#4d2d86"/>
+    <text class="num" x="17" y="24" text-anchor="middle">5</text>
+    <text class="cardTitle" x="148" y="24" text-anchor="middle">Scoring</text>
+    <text class="cardTitle" x="148" y="47" text-anchor="middle">&amp; Assessment</text>
+    <path d="M62 135a48 48 0 1 1 96 0" fill="none" stroke="#22c55e" stroke-width="12"/>
+    <path d="M86 92a48 48 0 0 1 48 0" fill="none" stroke="#facc15" stroke-width="12"/>
+    <path d="M134 92a48 48 0 0 1 24 43" fill="none" stroke="#ef4444" stroke-width="12"/>
+    <path class="icon" d="M110 135l28-28"/>
+    <text class="body cardText" x="148" y="174">Calculate wastage score</text>
+    <text class="body cardText" x="148" y="198">and job fit score</text>
+  </g>
+
+  <!-- Card 6 -->
+  <g transform="translate(440,410)">
+    <rect class="card" x="0" y="0" width="295" height="210" rx="16" stroke="#2b65ad"/>
+    <rect x="0" y="0" width="295" height="48" rx="16" fill="#e7f0ff"/>
+    <circle class="badge" cx="17" cy="17" r="22"/>
+    <text class="num" x="17" y="24" text-anchor="middle">6</text>
+    <text class="cardTitle" x="148" y="24" text-anchor="middle">Recommendations</text>
+    <text class="cardTitle" x="148" y="47" text-anchor="middle">&amp; Career Planning</text>
+    <circle class="icon" cx="82" cy="108" r="42"/>
+    <circle class="icon" cx="82" cy="108" r="22"/>
+    <path class="icon" d="M82 108l45-45"/>
+    <rect class="icon" x="178" y="76" width="60" height="78" rx="7"/>
+    <path class="icon" d="M190 100h28M190 124h34"/>
+    <text class="body cardText" x="148" y="174">Recommend roles, ATS tips</text>
+    <text class="body cardText" x="148" y="198">and career roadmap</text>
+  </g>
+
+  <!-- Card 7 -->
+  <g transform="translate(805,410)">
+    <rect class="card" x="0" y="0" width="295" height="210" rx="16" stroke="#3f8f4d"/>
+    <rect x="0" y="0" width="295" height="48" rx="16" fill="#e8f7eb"/>
+    <circle cx="17" cy="17" r="22" fill="#2f7d38"/>
+    <text class="num" x="17" y="24" text-anchor="middle">7</text>
+    <text class="cardTitle" x="148" y="24" text-anchor="middle">AI Career Support</text>
+    <text class="cardTitle" x="148" y="47" text-anchor="middle">&amp; Progress Tracking</text>
+    <rect class="icon" x="52" y="83" width="76" height="60" rx="12"/>
+    <circle class="iconFill" cx="77" cy="112" r="4"/>
+    <circle class="iconFill" cx="103" cy="112" r="4"/>
+    <path class="icon" d="M72 83v-18M108 83v-18"/>
+    <path class="icon" d="M174 142V96M206 142V78M238 142V115"/>
+    <path class="icon" d="M166 142h84M172 92l26 18 42-50"/>
+    <text class="body cardText" x="148" y="174">Chatbot, mock interview</text>
+    <text class="body cardText" x="148" y="198">and progress tracking</text>
+  </g>
+
+  <!-- Card 8 -->
+  <g transform="translate(1170,410)">
+    <rect class="card" x="0" y="0" width="295" height="210" rx="16" stroke="#7253ad"/>
+    <rect x="0" y="0" width="295" height="48" rx="16" fill="#efe8ff"/>
+    <circle cx="17" cy="17" r="22" fill="#4d2d86"/>
+    <text class="num" x="17" y="24" text-anchor="middle">8</text>
+    <text class="cardTitle" x="148" y="24" text-anchor="middle">Dashboard</text>
+    <text class="cardTitle" x="148" y="47" text-anchor="middle">&amp; Reports</text>
+    <rect class="icon" x="52" y="78" width="90" height="70" rx="8"/>
+    <path class="icon" d="M72 132V108M98 132V92M124 132v-34"/>
+    <rect class="icon" x="185" y="72" width="58" height="76" rx="6"/>
+    <path class="icon" d="M228 72v22h15"/>
+    <text class="body cardText" x="148" y="174">Show dashboard, history</text>
+    <text class="body cardText" x="148" y="198">and PDF reports</text>
+  </g>
+
+  <!-- Arrows bottom -->
+  <path class="arrow" d="M1315 330 V382"/>
+  <path class="arrow" d="M1170 515 H1115"/>
+  <path class="arrow" d="M805 515 H750"/>
+  <path class="arrow" d="M440 515 H385"/>
+
+  <!-- Storage -->
+  <rect class="storage" x="75" y="690" width="1390" height="105" rx="15"/>
+  <text class="cardTitle" x="800" y="725" text-anchor="middle">Data Storage &amp; Management</text>
+  <text class="body" x="800" y="758" text-anchor="middle">Stores profiles, resumes, scores, roadmaps, interviews, chatbot history and reports securely.</text>
+  <path class="softArrow" d="M800 620 V680"/>
+
+  <!-- Outcomes -->
+  <rect class="outcome" x="150" y="845" width="1300" height="92" rx="18"/>
+  <rect class="titleBox" x="675" y="820" width="250" height="44" rx="9"/>
+  <text class="cardTitle" x="800" y="849" text-anchor="middle" fill="#fff" style="fill:#fff">OUTCOME</text>
+  <g transform="translate(205,876)">
+    <circle class="iconFill" cx="26" cy="28" r="18"/>
+    <path class="iconFill" d="M0 65c6-28 46-28 52 0z"/>
+    <text class="body" x="78" y="30">Identify skill wastage</text>
+    <text class="body" x="78" y="55">and unused skills</text>
+  </g>
+  <g transform="translate(505,876)">
+    <rect class="icon" x="0" y="5" width="50" height="58" rx="6"/>
+    <path class="icon" d="M12 25l8 8 18-20M12 48l8 8 18-20"/>
+    <text class="body" x="72" y="30">Improve job fit</text>
+    <text class="body" x="72" y="55">and ATS readiness</text>
+  </g>
+  <g transform="translate(815,876)">
+    <path class="icon" d="M8 64V38M36 64V22M64 64V10M4 64h72"/>
+    <path class="icon" d="M8 38l28-16 28-12"/>
+    <text class="body" x="100" y="30">Recommend better</text>
+    <text class="body" x="100" y="55">career paths</text>
+  </g>
+  <g transform="translate(1145,876)">
+    <path class="icon" d="M24 64V20M24 20h58l-14 18 14 18H24"/>
+    <circle class="iconFill" cx="8" cy="64" r="8"/>
+    <text class="body" x="100" y="30">Support career growth</text>
+    <text class="body" x="100" y="55">with AI guidance</text>
+  </g>
+</svg>

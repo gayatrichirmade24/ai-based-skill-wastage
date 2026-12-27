@@ -1,0 +1,130 @@
+{
+  "skill_extraction": [
+    {
+      "id": "SE-01",
+      "text": "Technical Skills: React, JavaScript, HTML, CSS, Git and TypeScript. Built responsive frontend dashboards.",
+      "expected_skills": ["react", "javascript", "html", "css", "git", "typescript"]
+    },
+    {
+      "id": "SE-02",
+      "text": "Data analyst with Python, SQL, Power BI, Excel, Tableau, statistics and data analysis experience.",
+      "expected_skills": ["python", "sql", "power bi", "excel", "tableau", "statistics", "data analysis"]
+    },
+    {
+      "id": "SE-03",
+      "text": "Backend developer using FastAPI, REST API, MongoDB, Docker, AWS, PostgreSQL and Git.",
+      "expected_skills": ["fastapi", "rest api", "mongodb", "docker", "aws", "postgresql", "git"]
+    },
+    {
+      "id": "SE-04",
+      "text": "Android developer skilled in Java, Kotlin, Firebase, Android Studio concepts, communication and problem solving.",
+      "expected_skills": ["android", "java", "kotlin", "firebase", "communication", "problem solving"]
+    },
+    {
+      "id": "SE-05",
+      "text": "Machine learning project using pandas, numpy, scikit-learn, TensorFlow, deep learning and SQL.",
+      "expected_skills": ["machine learning", "pandas", "numpy", "scikit-learn", "tensorflow", "deep learning", "sql"]
+    },
+    {
+      "id": "SE-06",
+      "text": "DevOps engineer with Linux, Docker, Kubernetes, CI/CD, Terraform, Git and AWS deployment experience.",
+      "expected_skills": ["linux", "docker", "kubernetes", "ci/cd", "terraform", "git", "aws"]
+    }
+  ],
+  "ats": [
+    {
+      "id": "ATS-01",
+      "resume": "Summary: Backend engineer. Skills: Python, AWS, Docker, Kubernetes, SQL, Git. Experience: Built 4 cloud APIs and reduced deployment time by 30%. Education: B.Tech Computer Science. Projects: Cloud deployment platform.",
+      "job_description": "Required skills: Python, AWS, Docker, Kubernetes, SQL. Minimum 1 year experience. Responsibilities include building cloud APIs and deploying scalable services.",
+      "expected_category": "Strong"
+    },
+    {
+      "id": "ATS-02",
+      "resume": "Summary: Frontend developer. Skills: React, JavaScript, HTML, CSS. Education: B.Tech. Projects: Portfolio website.",
+      "job_description": "Required skills: Salesforce, CRM, HubSpot, negotiation and sales pipeline management. Minimum 2 years sales experience.",
+      "expected_category": "Weak"
+    },
+    {
+      "id": "ATS-03",
+      "resume": "Summary: Data analyst fresher. Skills: Python, SQL, Excel. Education: B.Tech. Projects: Sales dashboard using SQL and Python.",
+      "job_description": "Required skills: Python, SQL, Power BI, Excel, Tableau. Responsibilities include dashboard reporting and business data analysis.",
+      "expected_category": "Moderate"
+    },
+    {
+      "id": "ATS-04",
+      "resume": "Summary: Frontend developer. Skills: React, TypeScript, Redux, Next.js, JavaScript, HTML, CSS. Experience: Built 3 responsive web apps. Education: B.Tech. Projects: E-commerce frontend.",
+      "job_description": "Required skills: React, TypeScript, Redux, Next.js and API Integration. Responsibilities include building modern web interfaces.",
+      "expected_category": "Strong"
+    },
+    {
+      "id": "ATS-05",
+      "resume": "Summary: Mobile developer. Skills: Java, Firebase, Android, SQL. Education: B.Tech. Projects: Attendance app.",
+      "job_description": "",
+      "expected_category": "No JD"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "REC-01",
+      "skills": ["react", "javascript", "html", "css", "git", "typescript"],
+      "expected_top_role": "Frontend Developer"
+    },
+    {
+      "id": "REC-02",
+      "skills": ["python", "sql", "power bi", "excel", "tableau", "data analysis", "statistics"],
+      "expected_top_role": "Data Analyst"
+    },
+    {
+      "id": "REC-03",
+      "skills": ["python", "machine learning", "deep learning", "pandas", "numpy", "scikit-learn", "sql", "statistics"],
+      "expected_top_role": "Data Scientist"
+    },
+    {
+      "id": "REC-04",
+      "skills": ["docker", "kubernetes", "aws", "linux", "ci/cd", "terraform", "git"],
+      "expected_top_role": "DevOps Engineer"
+    },
+    {
+      "id": "REC-05",
+      "skills": ["react", "node.js", "python", "sql", "mongodb", "rest api", "docker"],
+      "expected_top_role": "Full Stack Developer"
+    }
+  ],
+  "scoring": [
+    {
+      "id": "SC-01",
+      "resume_skills": ["react", "javascript", "html", "css", "git", "typescript"],
+      "current_role": "Frontend Developer",
+      "expected_wastage_category": "Good",
+      "expected_fit_category": "Strong"
+    },
+    {
+      "id": "SC-02",
+      "resume_skills": ["python", "sql", "machine learning", "power bi", "tableau"],
+      "current_role": "Frontend Developer",
+      "expected_wastage_category": "High",
+      "expected_fit_category": "Weak"
+    },
+    {
+      "id": "SC-03",
+      "resume_skills": ["python", "sql", "power bi", "excel", "tableau", "data analysis"],
+      "current_role": "Data Analyst",
+      "expected_wastage_category": "Good",
+      "expected_fit_category": "Strong"
+    },
+    {
+      "id": "SC-04",
+      "resume_skills": ["docker", "kubernetes", "aws", "linux", "ci/cd", "terraform", "git"],
+      "current_role": "DevOps Engineer",
+      "expected_wastage_category": "Good",
+      "expected_fit_category": "Strong"
+    },
+    {
+      "id": "SC-05",
+      "resume_skills": ["react", "javascript", "python", "sql", "mongodb", "rest api"],
+      "current_role": "Backend Developer",
+      "expected_wastage_category": "Moderate",
+      "expected_fit_category": "Medium"
+    }
+  ]
+}
