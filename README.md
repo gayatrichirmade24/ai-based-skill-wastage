@@ -1,78 +1,147 @@
-# SkillNirva AI
+# SkillNirva AI 🚀
+### AI-Powered Career Intelligence Platform
 
-SkillNirva AI is a career-intelligence web application that combines profile and resume analysis, skill utilization insights, job-fit and ATS guidance, career recommendations, learning roadmaps, mock interviews, and a career assistant.
+SkillNirva AI is an intelligent career development platform that helps users analyze their resumes, identify skill gaps, evaluate job compatibility, improve ATS readiness, and discover personalized career opportunities.
 
-## What It Does
+It combines AI-powered resume analysis, skill utilization insights, career recommendations, learning roadmaps, mock interviews, and an interactive career assistant.
 
-- Authenticates users with Firebase email/password and Google sign-in.
-- Stores a per-user career profile and accepts PDF resumes.
-- Extracts resume text and skills, then compares them with the current role or a supplied job description.
-- Shows matched, missing, and underused skills with explainable skill-wastage and job-fit scores.
-- Provides ATS analysis for a supplied job description, or estimated role-based ATS readiness when one is not supplied.
-- Recommends roles and displays job-market insights from available live providers with local dataset fallback.
-- Generates role-specific career roadmaps and supports progress tracking.
-- Offers configurable mock interviews with feedback and saved results.
-- Provides a context-aware career assistant, activity history, and printable/downloadable analysis reports.
+## ✨ Features
 
-Scores and recommendations are guidance based on the inputs and project rules; they are not hiring guarantees. The reported 98.66% average is based on small labeled feature test sets. See `backend/evaluate_accuracy.py` and `backend/testdata/accuracy_testdata.json` for the evaluation procedure and cases.
+- **User Authentication:** Firebase email/password and Google Sign-In.
+- **Resume Analysis:** Upload PDF resumes and extract professional skills.
+- **Skill Intelligence:** Identify matched, missing, and underutilized skills.
+- **Skill Wastage Analysis:** Understand how effectively existing skills align with career goals.
+- **Job-Fit Analysis:** Evaluate compatibility with target job roles.
+- **ATS Analysis:** Analyze resumes against job descriptions and estimate ATS readiness.
+- **Career Recommendations:** Discover suitable roles and job opportunities.
+- **Career Roadmaps:** Generate personalized learning plans and track progress.
+- **Mock Interviews:** Practice role-specific interviews and receive feedback.
+- **AI Career Assistant:** Get context-aware career guidance.
+- **Reports and History:** Access saved analyses, interview results, and downloadable reports.
 
-## Project Layout
+## 🛠️ Technology Stack
+
+| Component | Technology |
+|---|---|
+| Frontend | React.js, Vite |
+| Backend | Python, FastAPI |
+| Database | MongoDB |
+| Authentication | Firebase |
+| AI Integration | Google Gemini API |
+| Job Search | Adzuna, RapidAPI |
+| API Documentation | Swagger UI |
+
+## 📁 Project Structure
 
 ```text
-.
-|-- backend/              FastAPI API, analysis logic, and data
-|   |-- datasets/         Job-market and occupation data for fallback
-|   |-- routes/           User, resume, analysis, roadmap, and chat endpoints
-|   `-- testdata/         Labeled evaluation cases
-|-- DFD_DIAGRAM.md        Data-flow diagram documentation
-|-- ER_DIAGRAM.md         Database entity-relationship documentation
-|-- PROJECT_REPORT.md     Project report
-|-- public/               Static assets served by Vite
-|-- scripts/              Project helper scripts
-`-- src/                  React application
-    |-- components/       Shared navigation, chat, route, and feedback UI
-    |-- context/          Authentication context
-    `-- pages/            Homepage and product modules
+SkillNirva-AI/
+│
+├── backend/
+│   ├── datasets/
+│   ├── routes/
+│   ├── testdata/
+│   ├── evaluate_accuracy.py
+│   ├── main.py
+│   └── requirements.txt
+│
+├── public/
+├── scripts/
+│
+├── src/
+│   ├── components/
+│   ├── context/
+│   └── pages/
+│
+├── DFD_DIAGRAM.md
+├── ER_DIAGRAM.md
+├── PROJECT_REPORT.md
+├── package.json
+└── README.md
 ```
 
-Generated build output, temporary imports, local environment files, and private or generated demo artifacts are intentionally excluded from Git.
-
-## Requirements
+## ⚙️ Requirements
 
 - Node.js and npm
-- Python 3.10 or newer
-- MongoDB running locally or a configured MongoDB service
-- A Firebase project configured in `src/context/AuthContext.jsx`
-- Optional Gemini and job-search provider keys for AI and live-market integrations
+- Python 3.10+
+- MongoDB
+- Firebase project
+- Optional: Gemini, Adzuna, and RapidAPI credentials
 
-## Run Locally
+## 🚀 Installation and Setup
 
-### Frontend
+### 1. Clone the Repository
 
-From the project root, open a terminal and run:
-
-```powershell
-npm install
-npm run dev
+```bash
+git clone <YOUR_REPOSITORY_URL>
+cd SkillNirva-AI
 ```
 
-Vite normally serves the app at `http://localhost:5173`.
+### 2. Install Frontend Dependencies
 
-### Backend
+```bash
+npm install
+```
 
-In a second terminal, from the project root, run:
+### 3. Configure Firebase
 
-```powershell
+Configure your Firebase project in:
+
+```text
+src/context/AuthContext.jsx
+```
+
+Enable Email/Password and Google authentication in Firebase Console.
+
+### 4. Set Up Backend
+
+```bash
 cd backend
 python -m venv .venv
+```
+
+Activate the virtual environment.
+
+**Windows:**
+```powershell
 .\.venv\Scripts\Activate.ps1
+```
+
+**macOS/Linux:**
+```bash
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
+```
+
+### 5. Start Backend
+
+Ensure MongoDB is running, then execute:
+
+```bash
 python -m uvicorn main:app --reload
 ```
 
-Make sure MongoDB is running before using features that save backend data. The API is available at `http://127.0.0.1:8000`; interactive API documentation is at `http://127.0.0.1:8000/docs`.
+Backend: `http://127.0.0.1:8000`
 
-The backend reads optional provider settings from the process environment. Set keys in the same terminal before starting the backend; never commit real keys:
+### 6. Start Frontend
+
+Open another terminal in the project root:
+
+```bash
+npm run dev
+```
+
+Frontend: `http://localhost:5173`
+
+## 🔑 Environment Variables
+
+Optional API integrations can be configured using environment variables.
+
+**Windows PowerShell:**
 
 ```powershell
 $env:GEMINI_API_KEY = "your-key"
@@ -82,31 +151,49 @@ $env:ADZUNA_APP_KEY = "your-app-key"
 $env:RAPIDAPI_KEY = "your-key"
 ```
 
-`backend/.env.example` documents the Gemini variables. The current backend reads environment variables directly and does not automatically load a `.env` file. Provider keys are optional; unavailable live sources use the local dataset fallback where supported.
+Provider keys are optional. Supported features use local dataset fallbacks when live providers are unavailable.
 
-## Quality Checks
+The backend reads environment variables directly and does not automatically load a `.env` file.
 
-From the project root:
+**Never commit API keys, credentials, or user resumes to GitHub.**
 
-```powershell
+## 📡 API Documentation
+
+Once the backend is running, access interactive API documentation at:
+
+`http://127.0.0.1:8000/docs`
+
+## 🧪 Quality Checks
+
+Run from the project root:
+
+```bash
 npm run build
 npm run lint
 ```
 
-The build creates `dist/`, which is generated output and should not be committed.
+## 📊 Evaluation
 
-## Evaluation
+Run the backend evaluation:
 
-Run the labeled test-data evaluation from the backend directory:
-
-```powershell
+```bash
+cd backend
 python evaluate_accuracy.py
 ```
 
-The reported feature metrics are skill-extraction average F1 and category/top-1 accuracy for ATS, recommendations, skill wastage, and job fit. The 98.66% figure is the unweighted mean of these five metrics on the current small test set, not a broad real-world system accuracy claim.
+Evaluation files:
 
-## Data and Secrets
+- `evaluate_accuracy.py`
+- `testdata/accuracy_testdata.json`
 
-- Keep `backend/.env`, API keys, credentials, and user resumes out of version control.
-- The datasets in `backend/datasets/` are used for local market fallback and role/skill information. Retain their original source and license notices when redistributing them.
-- Do not add generated user reports or real candidate information to the public repository.
+The reported **98.66% average** represents the unweighted mean of five feature-level metrics on a small labeled test set. It is not a measure of overall real-world accuracy or a guarantee of hiring success.
+
+## 📚 Documentation
+
+- `PROJECT_REPORT.md` – Project report
+- `DFD_DIAGRAM.md` – Data Flow Diagram
+- `ER_DIAGRAM.md` – Entity Relationship Diagram
+
+---
+
+**SkillNirva AI — Discover Your Skills. Identify Your Potential. Navigate Your Career.** 🚀
