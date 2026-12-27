@@ -19,31 +19,37 @@ Scores and recommendations are guidance based on the inputs and project rules; t
 ## Project Layout
 
 ```text
-backend/                 FastAPI API, analysis logic, routes, and datasets
-  datasets/              Local job-market and occupation data used as fallback
-  routes/                User, resume, analysis, roadmap, and chat endpoints
-  testdata/              Labeled evaluation cases
-src/                     React application
-  components/            Shared navigation, chat, route, and feedback UI
-  context/               Authentication context
-  pages/                 Homepage and signed-in product modules
-public/                  Static assets served by Vite
-scripts/                 Project helper scripts
+.
+|-- backend/              FastAPI API, analysis logic, and data
+|   |-- datasets/         Job-market and occupation data for fallback
+|   |-- routes/           User, resume, analysis, roadmap, and chat endpoints
+|   `-- testdata/         Labeled evaluation cases
+|-- DFD_DIAGRAM.md        Data-flow diagram documentation
+|-- ER_DIAGRAM.md         Database entity-relationship documentation
+|-- PROJECT_REPORT.md     Project report
+|-- public/               Static assets served by Vite
+|-- scripts/              Project helper scripts
+`-- src/                  React application
+    |-- components/       Shared navigation, chat, route, and feedback UI
+    |-- context/          Authentication context
+    `-- pages/            Homepage and product modules
 ```
 
-Generated build output, temporary imports, local environment files, and private/demo artifacts are intentionally excluded from Git.
+Generated build output, temporary imports, local environment files, and private or generated demo artifacts are intentionally excluded from Git.
 
 ## Requirements
 
 - Node.js and npm
 - Python 3.10 or newer
-- MongoDB running locally, or a configured MongoDB service
-- Firebase project configuration in `src/context/AuthContext.jsx`
+- MongoDB running locally or a configured MongoDB service
+- A Firebase project configured in `src/context/AuthContext.jsx`
 - Optional Gemini and job-search provider keys for AI and live-market integrations
 
 ## Run Locally
 
 ### Frontend
+
+From the project root, open a terminal and run:
 
 ```powershell
 npm install
@@ -54,6 +60,8 @@ Vite normally serves the app at `http://localhost:5173`.
 
 ### Backend
 
+In a second terminal, from the project root, run:
+
 ```powershell
 cd backend
 python -m venv .venv
@@ -62,7 +70,7 @@ pip install -r requirements.txt
 python -m uvicorn main:app --reload
 ```
 
-The API is available at `http://127.0.0.1:8000`; interactive API documentation is at `http://127.0.0.1:8000/docs`.
+Make sure MongoDB is running before using features that save backend data. The API is available at `http://127.0.0.1:8000`; interactive API documentation is at `http://127.0.0.1:8000/docs`.
 
 The backend reads optional provider settings from the process environment. Set keys in the same terminal before starting the backend; never commit real keys:
 
@@ -74,7 +82,18 @@ $env:ADZUNA_APP_KEY = "your-app-key"
 $env:RAPIDAPI_KEY = "your-key"
 ```
 
-`backend/.env.example` documents the Gemini variables; the current backend reads environment variables directly and does not automatically load a `.env` file.
+`backend/.env.example` documents the Gemini variables. The current backend reads environment variables directly and does not automatically load a `.env` file. Provider keys are optional; unavailable live sources use the local dataset fallback where supported.
+
+## Quality Checks
+
+From the project root:
+
+```powershell
+npm run build
+npm run lint
+```
+
+The build creates `dist/`, which is generated output and should not be committed.
 
 ## Evaluation
 
